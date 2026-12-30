@@ -1,0 +1,10 @@
+{
+  "description": "cluster-api-provider-tinkerbell jsonnet library",
+  "groups": "infrastructure.cluster.x-k8s.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/tinkerbell/cluster-api-provider-tinkerbell",
+    "assets": "infrastructure-components.yaml",
+    "versionLimit": 4
+  }
+}
